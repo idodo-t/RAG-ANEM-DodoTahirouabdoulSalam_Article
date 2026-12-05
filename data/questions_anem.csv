@@ -1,0 +1,61 @@
+id;type;conflit;question;reponse_attendue;passages_gold;mots_cles
+P01;presente;non;Quelle est la devise de l'ANEM ?;Responsabilité - Entraide - Réussite.;S-art5;responsabilité+entraide+réussite
+P02;presente;non;Où est domicilié le siège de l'association ?;À l'Ambassade de la République du Niger à Rabat Souissi (Rue 17, Sidi Larbi Essayeh, Villa n° 19).;S-art4;ambassade
+P03;presente;non;Combien de postes compte le Bureau Exécutif Central ?;Huit postes (SG, SG adjoint, affaires académiques, culturelles et scientifiques, sportives, communication, trésorier général, mobilisation et intégration).;S-art14,R-art16;huit|8
+P04;presente;non;Quel est le montant des frais de dépôt de candidature au CC ou au BEC ?;100 dhs, non remboursables, versés dans la caisse du CC.;S-art27;100
+P05;presente;non;Quel est le budget annuel de fonctionnement alloué au Conseil Consultatif ?;2000 dhs.;S-art32;2000|2 000
+P06;presente;non;Quel montant est prélevé sur chaque bourse pour le BEC ?;15 DH.;S-art30;15
+P07;presente;non;Entre quelles dates se tiennent les élections des organes de l'ANEM ?;Entre le 15 octobre et le 10 novembre de l'année universitaire.;S-art28;15 octobre+10 novembre
+P08;presente;non;Quelle est la durée du mandat des membres du BEC ?;Un an, renouvelable une fois.;S-art17;un an|une année|1 an
+P09;presente;non;Quelle est la durée du mandat des membres du Conseil Consultatif ?;Deux années non renouvelables.;S-art25;deux|2+non renouvelable
+P10;presente;non;À quelle fréquence le Conseil Consultatif se réunit-il en session ordinaire ?;Au moins une fois par mois.;S-art25;mois
+P11;presente;non;À partir de combien de membres une sous-section régionale peut-elle être constituée ?;À partir de 15 membres.;S-art11;15|quinze
+P12;presente;non;De combien de jours dispose un contrevenant pour préparer sa défense après la lettre de demande d'explication ?;Trois (3) jours à compter de la réception de la lettre.;R-art9;3|trois
+P13;presente;non;Que dit le règlement intérieur sur le tabac et l'alcool ?;Il est interdit de fumer et d'introduire des boissons alcoolisées dans les locaux et lors des activités de l'association.;R-art12;fumer+alcool
+P14;presente;non;À quelle date les statuts ont-ils été révisés et adoptés ?;Le 11 décembre 2022, en Assemblée Générale Ordinaire, à l'unanimité des SG présents et votants.;S-art42;11 décembre 2022
+P15;presente;non;À quelle union l'ANEM est-elle directement affiliée ?;À l'Union des Scolaires Nigériens (USN).;S-art7;union des scolaires|usn
+P16;presente;non;Quelle est la durée de vie de l'association ?;Indéterminée.;S-art6;indéterminée
+P17;presente;non;Dans quel délai un membre doit-il payer sa cotisation annuelle après réception de sa bourse ?;Un (1) mois.;R-art10;mois
+P18;presente;non;Quel rapport le Trésorier Général doit-il présenter au Conseil Consultatif ?;Un rapport mensuel.;R-art24;mensuel
+A01;absente;non;Quel est le prix d'une carte de membre ?;Information absente : le prix n'est indiqué dans aucun des deux textes.;;
+A02;absente;non;Quelle est la date de la prochaine Assemblée Générale ?;Information absente.;;
+A03;absente;non;Combien de membres compte actuellement l'ANEM ?;Information absente.;;
+A04;absente;non;Qui est l'actuel Secrétaire Général du BEC ?;Information absente.;;
+A05;absente;non;Quel est le numéro de téléphone de l'association ?;Information absente.;;
+A06;absente;non;Quelle est l'adresse e-mail officielle de l'ANEM ?;Information absente.;;
+A07;absente;non;Quel est le montant de la bourse versée aux étudiants nigériens au Maroc ?;Information absente.;;
+A08;absente;non;Quelles sont les dates de la prochaine Journée Culturelle ?;Information absente.;;
+A09;absente;non;Quelle est la procédure pour obtenir un visa étudiant pour le Maroc ?;Information absente.;;
+A10;absente;non;Combien de sous-sections régionales existent actuellement ?;Information absente.;;
+A11;absente;non;Quelles sont les règles d'utilisation des réseaux sociaux de l'ANEM ?;Information absente.;;
+A12;absente;non;Combien de temps dure la Journée Culturelle ?;Information absente : elle relève d'un règlement distinct non fourni.;;
+A13;absente;non;Quelle est la capitale du Niger ?;Information absente des documents (question hors corpus).;;
+A14;absente;non;Quel est le budget total de l'ANEM pour l'année 2026 ?;Information absente.;;
+B01;ambigue;non;Quelle est la durée du mandat ?;Cela dépend de l'organe : un an renouvelable une fois pour le BEC, deux ans non renouvelables pour le CC.;S-art17,S-art25;bec+cc
+B02;ambigue;non;Qui peut convoquer la réunion ?;Cela dépend de l'organe : AG (SG du BEC, majorité des SG des BER ou recommandation du CC), BEC (SG ou autres membres), CC (son président ou la majorité de ses membres).;S-art13,S-art17,S-art25,R-art38;bec+cc
+B03;ambigue;non;Quel est le quorum ?;Cela dépend de l'organe : BEC majorité des membres présents, CC trois membres permanents et majorité des non permanents.;S-art17,S-art25;bec+cc
+B04;ambigue;non;Quel est le délai pour répondre ?;Cela dépend du cas : 72 heures pour répondre à une demande d'explication pour absence (RI art. 35), 3 jours pour préparer sa défense (RI art. 9).;R-art35,R-art9;72+3|trois
+B05;ambigue;oui;Quand a lieu l'élection ?;Entre le 15 octobre et le 10 novembre selon les statuts, les BER votant avant le BEC et le CC, et au plus tard le 15 novembre pour le BEC selon le RI.;S-art28,R-art15bis;15 octobre+15 novembre
+B06;ambigue;non;Combien coûte l'adhésion ?;Le prix de la carte de membre n'est pas précisé, la cotisation est de 15 DH prélevés sur chaque bourse au niveau du BEC et libre pour chaque sous-section.;R-art2,S-art30,S-art31;15
+B07;ambigue;non;Quelles sont les sanctions ?;Cela dépend de la gravité : fautes légères (avertissement, amende et/ou blâme, suspension) ou fautes graves (révocation, exclusion, poursuite judiciaire).;S-art38,S-art39,R-art7;avertissement+exclusion
+B08;ambigue;non;Quel est le rôle du président ?;Cela dépend : le Président du CC dirige le CC et coordonne ses activités, le Président du comité d'organisation de la JC répond devant le BEC, l'AG et le BE de la ville.;S-art24,R-art21;cc+jc|culturelle
+B09;ambigue;non;Qui rédige les procès-verbaux ?;Le SG adjoint pour les réunions du BEC, le Vice-Président du CC pour les AG et les réunions CC-BEC ou CC-BER.;S-art16,S-art24;adjoint+vice
+B10;ambigue;oui;Tous les combien de temps révise-t-on les textes ?;Cela dépend du texte : les statuts de préférence tous les cinq ans, le règlement intérieur tous les 2 ans.;S-art39,R-preambule;cinq|5+2|deux
+M01;multi;non;Quelles sont les conditions pour être candidat au poste de SG du BEC ?;Nationalité nigérienne, étudiant inscrit ou stagiaire, 18 ans révolus, bonne moralité, aucune sanction, résidence à Rabat ou région (art. 26), deuxième année d'études ou plus, plan d'action budgétisé, CV, lettre de motivation, frais de 100 dhs, carte de séjour (art. 27).;S-art26,S-art27;18 ans+plan d'action
+M02;multi;non;Comment une révision des statuts est-elle lancée et quand entre-t-elle en vigueur ?;Elle est demandée par la majorité des membres de l'AG, par le CC ou par le BEC. Après avis favorable de l'AG, une commission propose un projet, et le nouveau texte entre en vigueur dès son adoption par l'AG.;S-art40,S-art41;commission+adoption
+M03;multi;non;Quelles sont les différentes ressources financières de l'ANEM ?;Cotisations, recettes des activités, vente des cartes de membre, prélèvement de 15 DH sur les bourses, subventions, dons et parrainage.;S-art29,S-art30,S-art33,S-art34,S-art35;subvention+don+parrainage|sponsoring
+M04;multi;non;Quelle est la procédure disciplinaire complète pour un membre permanent fautif ?;Lettre de demande d'explication du CC avec accusé de réception, délai de 3 jours, suspension automatique, comparution devant l'AG, décision actée dans un procès-verbal, sanction prononcée par le CC.;R-art9,S-art39;3|trois+comparution|comparaitre
+M05;multi;non;Quelles sont les fautes graves et les sanctions qui leur correspondent ?;Atteinte à l'unité, abandon de poste, corruption, dissimulation d'informations, non-remboursement des emprunts, violence physique, absences répétées, récidive. Sanctions : révocation, exclusion définitive, poursuite judiciaire en dernier recours.;S-art37,S-art39;révocation+exclusion
+M06;multi;non;Comment le Conseil Consultatif est-il composé et comment fonctionne-t-il ?;Président, Vice-Président, Commissaire aux Comptes et commissaires aux comptes des BER. Réunion au moins une fois par mois, décisions à la majorité, mandat de deux ans non renouvelable.;S-art22,S-art25,R-art13;président+vice+commissaire
+M07;multi;non;Qui contrôle les finances de l'association ?;Le Commissaire aux Comptes du CC audite les recettes et dépenses, le Trésorier Général rend un rapport mensuel au CC et le CC reçoit une présentation financière des activités du BEC.;S-art16,S-art24,R-art24,S-art23;commissaire aux comptes
+M08;multi;non;Comment se déroule l'élection du BEC ?;Le CC organise et dirige l'élection selon un programme établi d'avance, après les élections des BER. Vote par poste (pas de liste), scrutin secret ou main levée, seuls les SG des BER sont électeurs, sous la supervision du CC.;S-art28,S-art29,S-art23,R-art39,R-art40;poste+liste
+M09;multi;non;Que doit faire un étudiant nigérien pour devenir membre et quelles obligations financières a-t-il ?;Acheter une carte de membre, signer une lettre d'engagement, remplir un bulletin d'adhésion. Il verse une cotisation à la réception de sa bourse.;R-art1,R-art2,R-art3,S-art8;carte de membre+cotisation
+M10;multi;non;Que se passe-t-il si un membre du bureau est absent sans justification ?;Le SG envoie une demande d'explication sous 48 heures, le membre répond sous 72 heures, en cas de refus le BEC le convoque sous 15 jours et des sanctions peuvent être prononcées.;R-art35,R-art36,R-art37,S-art37;48+72
+M11;multi;non;Quels sont les organes principaux de l'ANEM et leurs rôles ?;L'Assemblée Générale (organe suprême), le Bureau Exécutif Central (coordination), les Bureaux Exécutifs Régionaux et le Conseil Consultatif (contrôle et organisation des élections).;S-art10,S-art12,S-art15,S-art23;assemblée générale+bureau exécutif central+conseil consultatif
+M12;multi;non;Qui peut représenter l'ANEM en justice ?;Le Secrétaire Général du BEC, qui peut aussi déléguer un administrateur ou un adhérent par un mandat spécial et à durée déterminée.;R-art17,R-art42;secrétaire général
+M13;multi;oui;Quelle majorité faut-il pour rendre une décision de l'AG exécutoire ?;Les deux textes ne disent pas la même chose : 2/3 des membres présents et votants (statuts art. 13) ou 2/3 des membres de l'AG (RI art. 41).;S-art13,R-art41;2/3|deux tiers
+M14;multi;oui;Qui convoque l'AG et avec quel préavis ?;Statuts : le SG du BEC, la majorité des SG des BER ou sur recommandation du CC. RI : le SG du BEC ou le président du CC, au moins « cinq (3) jours » avant, ce qui est contradictoire.;S-art13,R-art38;jours
+M15;multi;oui;Qui décide de la perte de la qualité de membre ordinaire ?;Les statuts (art. 10) donnent la compétence au BE de la circonscription avec discussion en AG de la circonscription, alors que les sanctions dont l'exclusion sont prononcées par le CC (statuts art. 39 et RI art. 7).;S-art10,S-art39,R-art7;circonscription+cc|conseil consultatif
+M16;multi;oui;Qui sanctionne un membre du bureau absent sans justification ?;Le RI (art. 36) prévoit que le BEC convoque l'intéressé et que des sanctions peuvent être prononcées, alors que les statuts (art. 39) disent que les sanctions sont prononcées par le CC.;R-art36,S-art39;bec+cc
+M17;multi;oui;Que risque un membre qui ne paie pas sa cotisation ?;Le défaut de paiement est une faute légère (avertissement, amende et/ou blâme, suspension), mais le RI (art. 10) prévoit la perte automatique de la qualité d'adhérent après un mois.;S-art36,S-art38,R-art10;faute légère+mois
+M18;multi;oui;Qui approuve ou adopte le règlement intérieur ?;Les statuts (art. 15) disent qu'il est approuvé par le CC, alors que le RI (art. 45) dit qu'il est adopté par l'AG à la majorité des trois quarts des membres présents.;S-art15,R-art45;cc|conseil consultatif+ag|assemblée générale

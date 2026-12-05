@@ -1,0 +1,10 @@
+pymupdf
+sentencepiece
+protobuf
+sentence-transformers
+transformers
+torch
+pandas
+numpy
+matplotlib
+accelerate
