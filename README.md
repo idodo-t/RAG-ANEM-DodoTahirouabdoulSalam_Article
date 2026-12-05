@@ -6,7 +6,7 @@
 **Abdoul Salam DODO TAHIROU**
 En double diplomation : Ingénieur d'État en Intelligence Artificielle et Data Science (EMSI Rabat) et Master 2 MIAGE AI2, Intelligence Artificielle Appliquée (Université Côte d'Azur, Nice). Ancien Secrétaire Général de l'ANEM à Errachidia (2022-2023).
 
-Projet TALN (IA & Science des Données, 5e année, EMSI Rabat), sujet 6.
+Projet TALN - IA & Science des Données.
 
 *English summary: a RAG chatbot over an association's bylaws and internal rules, evaluated on 60 questions with 3 chunking strategies and 2 open LLMs (Qwen2.5-3B/1.5B), with an NLI-based hallucination detector, a tuned refusal threshold, and a manual grading of all answers.*
 
